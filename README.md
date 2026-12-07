@@ -93,6 +93,8 @@ with a strong focus on backend development.
 
 ---
 
+
+
 ### Featured Projects
 
 #### Join — Kanban Task Management
@@ -104,7 +106,7 @@ cloud-based data storage.
 **Tech Stack:** JavaScript, HTML, CSS, Firebase Authentication,
 Cloud Firestore, Vite
 
-[Live Demo](https://stefan-ryll.com/join/)
+[Live Demo](https://join.stefan-ryll.com)
 
 #### WeatherForYou — Weather Application
 
@@ -113,20 +115,12 @@ conditions, five-day forecasts, and favorite locations.
 
 **Tech Stack:** Vue.js, Tailwind CSS, OpenWeather API
 
-#### Mikaste Resort — Resort Website
+#### El Pollo Loco — 2D Browser Game
 
-A resort website built using a modern frontend framework.
+An object-oriented 2D browser game featuring character
+movement, enemies, animations, and collision detection.
 
-**Tech Stack:** Svelte, SvelteKit
-
-#### Personal Portfolio
-
-My personal developer portfolio showcasing my projects,
-technical skills, and professional development.
-
-**Tech Stack:** Angular, TypeScript, SCSS
-
-[Live Demo](https://www.stefan-ryll.com)
+**Tech Stack:** JavaScript, HTML, CSS, HTML5 Canvas, OOP
 
 
 
