@@ -1,4 +1,6 @@
-<h1>👋 Hi, I’m Stefan Ryll</h1>
+# Hi, I'm Stefan Ryll
+
+Frontend Developer | Full-Stack Development in Progress
 
 
 
@@ -8,19 +10,13 @@
 
 ### About Me
 
-I'm a frontend developer based in Germany, currently expanding
-my skills in backend and full-stack development.
+I'm a frontend developer based in Germany with a passion
+for software development and practical problem-solving.
 
-- Building responsive web applications using **JavaScript**,
-  **TypeScript**, and modern frontend frameworks.
-- Currently focusing on **Python**, **Django**, **REST APIs**,
-  and relational databases.
-- Interested in **Clean Code**, software architecture,
-  and maintainable applications.
-- Continuously improving my skills through hands-on projects
-  and practical problem-solving.
-- Working towards becoming a **Full-Stack Developer**
-  with a strong focus on backend development.
+- Building responsive and interactive web applications.
+- Interested in clean code and maintainable software.
+- Continuously improving my skills through hands-on projects.
+- Expanding my expertise towards full-stack development.
 
 
 
@@ -49,7 +45,7 @@ my skills in backend and full-stack development.
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-#### Databases & Services
+#### Databases, APIs & Services
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
@@ -65,7 +61,7 @@ my skills in backend and full-stack development.
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-#### Deployment
+#### Hosting & Deployment
 
 ![Strato](https://img.shields.io/badge/STRATO-005B9F?style=flat-square)
 ![FileZilla](https://img.shields.io/badge/FileZilla-BF0000?style=flat-square&logo=filezilla&logoColor=white)
@@ -126,15 +122,10 @@ movement, enemies, animations, and collision detection.
 
 
 
-### 📫 How to Reach Me
+### Contact & Links
 
-- 📧 [Email me](mailto:mail@stefan-ryll.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/stefan-ryll-16a2a5282/?originalSubdomain=de)
-- 🌐 [Portfolio](http://www.stefan-ryll.com)
+- [Portfolio](https://www.stefan-ryll.com)
+- [LinkedIn](https://www.linkedin.com/in/stefan-ryll-16a2a5282/)
+- [Email](mailto:mail@stefan-ryll.com)
 
----
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=dein-username" alt="Visitor Badge"/>
-</p>
 
