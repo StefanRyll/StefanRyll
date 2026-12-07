@@ -106,8 +106,6 @@ cloud-based data storage.
 **Tech Stack:** JavaScript, HTML, CSS, Firebase Authentication,
 Cloud Firestore, Vite
 
-[Live Demo](https://join.stefan-ryll.com)
-
 #### WeatherForYou — Weather Application
 
 A responsive weather application featuring current weather
